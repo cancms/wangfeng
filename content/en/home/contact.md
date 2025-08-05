@@ -16,6 +16,3 @@ active: false
  
 ---
 
-I have recently completed my Master's in Industrial Design at **Tsinghua University**, and I’m currently seeking **Ph.D. opportunities for Spring or Fall 2026**.
-
-

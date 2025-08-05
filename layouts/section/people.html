@@ -67,7 +67,7 @@
                 <div class="btn-links">
                     {{ range $idx, $link := . }}
                       <a class="btn btn-outline-primary btn-page-header btn-sm"
-                         href="{{ $link.url }}">
+                         href="{{ $link.url | relURL }}">
                           {{ $link.name  | markdownify | emojify }}
                       </a>
                     {{end}}

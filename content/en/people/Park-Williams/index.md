@@ -6,7 +6,7 @@ title: Park Williams, Professor, Dept of Geography, UCLA
 email: email@exaple.com
 links: 
   - name: CV
-    url: "cv.pdf"
+    url: "uploads/cv.pdf"
   - name: Google Scholar
     url: "https://www.google.com"   
 
